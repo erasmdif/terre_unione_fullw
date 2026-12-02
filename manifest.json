@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "maps": {
+    "CANC_56_21": {
+      "dzi": "deepzoom/CANC_56_21.dzi",
+      "tiles": "deepzoom/CANC_56_21_files/",
+      "width": 16000,
+      "height": 11294,
+      "tileSize": 512,
+      "overlap": 1,
+      "format": "jpg",
+      "maxLevel": 14,
+      "tileCount": 1002,
+      "tileBytes": 60899805,
+      "sourceFilename": "CANC_56_21.jpg",
+      "quality": 90,
+      "createdAt": "2026-12-02T17:47:13.867280+00:00"
+    }
+  }
+}

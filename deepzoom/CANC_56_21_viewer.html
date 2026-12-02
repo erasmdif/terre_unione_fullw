@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anteprima Deep Zoom</title><style>
+body{margin:0;background:#24323d;color:#fff;font:16px system-ui}header{padding:12px 18px}
+#viewer{height:calc(100vh - 100px);background:#eee9df}p{font-size:13px;margin:6px 0}
+</style></head><body><header><strong id="title"></strong><p id="status"></p></header><div id="viewer"></div>
+<script src="https://cdn.jsdelivr.net/npm/openseadragon@6.1.1/build/openseadragon/openseadragon.min.js"></script>
+<script>
+const code="CANC_56_21", source={"Image": {"xmlns": "http://schemas.microsoft.com/deepzoom/2008", "Format": "jpg", "Overlap": 1, "TileSize": 512, "Size": {"Width": 16000, "Height": 11294}}};
+source.Image.Url=location.protocol==='file:' ? "https://raw.githubusercontent.com/erasmdif/terre_unione_fullw/main/deepzoom/CANC_56_21_files/" : './CANC_56_21_files/';
+document.getElementById('title').textContent=code+' · 16000 × 11294 px';
+document.getElementById('status').textContent=location.protocol==='file:' ? 'Tiles dalla repo remota: esegui prima il push. Per un test locale usa python3 -m http.server 8080 nella repo.' : 'Tiles locali: zoom con la rotella e trascinamento. Non è il viewer Tag del sito.';
+if(typeof OpenSeadragon==='undefined'){document.getElementById('status').textContent='OpenSeadragon non caricato: controlla la connessione Internet.';}
+else{OpenSeadragon({id:'viewer',tileSources:source,showNavigationControl:false,showNavigator:true,maxZoomPixelRatio:2});}
+</script></body></html>
